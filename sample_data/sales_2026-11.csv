@@ -1,0 +1,113 @@
+order_id,order_date,product,category,region,quantity,unit_price
+ORD-10168,15 Nov 2026,Standing Desk,Furniture,EAST, 6 ,$499.00
+ORD-10147,2026-11-29,Mechanical Keyboard,Electronics,North,3,89.5
+ORD-10194,2026-11-17,Webcam HD,Electronics,East,4,59.99
+ORD-10122,2026-11-22,Webcam HD,Electronics,East,2,59.99
+ORD-10163,2026-11-08,Monitor Arm,Accessories,North,6,79.99
+ORD-10089,2026-11-18,Desk Lamp,Home Office,South,3,34.99
+ORD-10161,2026-11-08,Webcam HD,Electronics,West,1,59.99
+ORD-10121,2026-11-20,Wireless Mouse,Electronics,North,2,29.99
+ORD-10103,2026-11-10,Noise-Cancel Headphones,Electronics,Central,5,129.99
+ORD-10153,2026-11-30,Desk Lamp,Home Office,West,3,34.99
+ORD-10093,2026-11-18,Wireless Mouse,Electronics,West,1,29.99
+ORD-10119,2026-11-13,Gel Pen Set,Stationery,East,6,9.99
+ORD-10116,2026-11-03,USB-C Hub,Electronics,West,3,45.0
+ORD-10092,2026-11-06,Noise-Cancel Headphones,Electronics,East,5,129.99
+ORD-10090,2026-11-29,Notebook Pack,Stationery,West,1,12.5
+ORD-10186,2026-11-28,Webcam HD,Electronics,North,2,59.99
+ORD-10113,2026-11-28,Office Chair,Furniture,North,4,249.0
+ORD-10088,2026-11-15,Webcam HD,Electronics,North,2,59.99
+ORD-10166,2026-11-10,Wireless Mouse,Electronics,West,1,29.99
+ORD-10108,2026-11-08,Noise-Cancel Headphones,Electronics,Central,4,129.99
+ORD-10187,2026-11-12,Wireless Mouse,Electronics,South,5,29.99
+ORD-10191,2026-11-25,Notebook Pack,Stationery,East,5,12.5
+ORD-10134,2026-11-01,Webcam HD,Electronics,West,3,59.99
+ORD-10137,2026-11-14,Webcam HD,Electronics,East,4,59.99
+ORD-10192,2026-11-04,Monitor Arm,Accessories,West,5,79.99
+ORD-10170,2026-11-24,Monitor Arm,Accessories,South,4,79.99
+ORD-10112,2026-11-05,Wireless Mouse,Electronics,Central,5,29.99
+ORD-10132,2026-11-05,Monitor Arm,Accessories,South,4,79.99
+ORD-10181,2026-11-27,Mechanical Keyboard,Electronics,Central,2,89.5
+ORD-10105,2026-11-16,Gel Pen Set,Stationery,East,3,9.99
+ORD-10133,2026-11-09,Webcam HD,Electronics,West,3,59.99
+ORD-10160,2026-11-27,Standing Desk,Furniture,East,1,499.0
+ORD-10127,2026-11-12,Office Chair,Furniture,West,2,249.0
+ORD-10176,2026-11-02,Office Chair,Furniture,West,3,249.0
+ORD-10118,2026-11-28,Mechanical Keyboard,Electronics,East,6,89.5
+ORD-10097,2026-11-14,Desk Lamp,Home Office,West,4,34.99
+ORD-10101,2026-11-25,Desk Lamp,Home Office,West,3,34.99
+ORD-10159,2026-11-22,Office Chair,Furniture,East,5,249.0
+ORD-10124,2026-11-23,Webcam HD,Electronics,North,4,59.99
+ORD-10150,2026-11-24,Office Chair,Furniture,West,2,249.0
+ORD-10156,2026-11-24,Webcam HD,Electronics,West,5,59.99
+ORD-10157,2026-11-03,Office Chair,Furniture,West,1,249.0
+ORD-10126,2026-11-11,Wireless Mouse,Electronics,North,3,29.99
+ORD-10196,2026-11-14,Standing Desk,Furniture,North,4,499.0
+ORD-10151,2026-11-05,Laptop Stand,Accessories,Central,3,39.95
+ORD-10172,2026-11-09,Standing Desk,Furniture,North,6,499.0
+ORD-10138,2026-11-07,Desk Lamp,Home Office,West,4,34.99
+ORD-10110,2026-11-24,Office Chair,Furniture,West,6,249.0
+ORD-10114,2026-11-17,Mechanical Keyboard,Electronics,West,1,89.5
+ORD-10095,2026-11-21,Mechanical Keyboard,Electronics,South,4,89.5
+ORD-10130,2026-11-03,USB-C Hub,Electronics,Central,4,45.0
+ORD-10109,2026-11-28,Laptop Stand,Accessories,West,1,39.95
+ORD-10185,2026-11-09,Gel Pen Set,Stationery,South,1,9.99
+ORD-10144,2026-11-26,Monitor Arm,Accessories,East,2,79.99
+ORD-10183,2026-11-26,USB-C Hub,Electronics,Central,1,45.0
+ORD-10091,2026-11-21,Wireless Mouse,Electronics,Central,2,29.99
+ORD-10193,2026-11-20,Laptop Stand,Accessories,North,6,39.95
+ORD-10184,2026-11-28,Desk Lamp,Home Office,South,2,34.99
+ORD-10180,2026-11-26,USB-C Hub,Electronics,Central,2,45.0
+ORD-10111,2026-11-13,Standing Desk,Furniture,South,4,499.0
+ORD-10149,2026-11-05,Noise-Cancel Headphones,Electronics,North,3,129.99
+ORD-10173,2026-11-07,Office Chair,Furniture,West,4,249.0
+ORD-10094,2026-11-27,Laptop Stand,Accessories,North,4,39.95
+ORD-10174,2026-11-28,Laptop Stand,Accessories,East,1,39.95
+ORD-10154,2026-11-28,Noise-Cancel Headphones,Electronics,East,1,129.99
+ORD-10199,2026-11-15,Desk Lamp,Home Office,South,,34.99
+ORD-10099,2026-11-07,Standing Desk,Furniture,Central,5,499.0
+ORD-10195,2026-11-01,Webcam HD,Electronics,North,4,59.99
+ORD-10148,2026-11-02,Notebook Pack,Stationery,Central,3,12.5
+ORD-10107,2026-11-30,Notebook Pack,Stationery,East,2,12.5
+ORD-10135,2026-11-18,Webcam HD,Electronics,South,1,59.99
+ORD-10120,2026-11-29,Noise-Cancel Headphones,Electronics,West,5,129.99
+ORD-10190,2026-11-24,Mechanical Keyboard,Electronics,North,4,89.5
+ORD-10142,2026-11-19,Wireless Mouse,Electronics,North,5,29.99
+ORD-10128,2026-11-17,Laptop Stand,Accessories,West,5,39.95
+ORD-10178,2026-11-07,Webcam HD,Electronics,Central,1,59.99
+ORD-10141,2026-11-01,Desk Lamp,Home Office,West,3,34.99
+ORD-10139,2026-11-08,Mechanical Keyboard,Electronics,West,5,89.5
+ORD-10182,2026-11-07,Monitor Arm,Accessories,South,3,79.99
+ORD-10131,2026-11-22,Monitor Arm,Accessories,South,4,79.99
+ORD-10140,2026-11-19,Office Chair,Furniture,East,6,249.0
+ORD-10117,2026-11-20,Office Chair,Furniture,West,6,249.0
+ORD-10145,2026-11-07,Webcam HD,Electronics,Central,3,59.99
+ORD-10188,2026-11-01,Office Chair,Furniture,South,3,249.0
+ORD-10115,2026-11-05,Noise-Cancel Headphones,Electronics,West,6,129.99
+ORD-10189,2026-11-05,Wireless Mouse,Electronics,West,5,29.99
+ORD-10175,2026-11-12,Webcam HD,Electronics,Central,6,59.99
+ORD-10171,2026-11-04,Webcam HD,Electronics,West,5,59.99
+ORD-10102,2026-11-09,Gel Pen Set,Stationery,North,3,9.99
+ORD-10177,2026-11-04,Laptop Stand,Accessories,West,1,39.95
+ORD-10100,2026-11-29,Noise-Cancel Headphones,Electronics,South,1,129.99
+ORD-10143,2026-11-16,Noise-Cancel Headphones,Electronics,East,2,129.99
+ORD-10197,2026-11-30,Noise-Cancel Headphones,Electronics,West,1,129.99
+ORD-10152,2026-11-17,Gel Pen Set,Stationery,East,2,9.99
+ORD-10146,2026-11-25,Webcam HD,Electronics,South,6,59.99
+ORD-10125,2026-11-23,USB-C Hub,Electronics,East,1,45.0
+ORD-10155,2026-11-03,Notebook Pack,Stationery,South,2,12.5
+ORD-10164,2026-11-30,Notebook Pack,Stationery,East,6,12.5
+ORD-10136,2026-11-12,Notebook Pack,Stationery,Central,3,12.5
+ORD-10198,not-a-date,Wireless Mouse,Electronics,North,1,29.99
+ORD-10179,2026-11-26,Wireless Mouse,Electronics,East,2,29.99
+ORD-10158,2026-11-18,Desk Lamp,Home Office,North,4,34.99
+ORD-10162,2026-11-29,Monitor Arm,Accessories,Central,3,79.99
+ORD-10169,2026-11-23,Noise-Cancel Headphones,Electronics,Central,4,129.99
+ORD-10167,2026-11-08,Mechanical Keyboard,Electronics,Central,2,89.5
+ORD-10123,2026-11-03,Noise-Cancel Headphones,Electronics,West,1,129.99
+ORD-10104,2026-11-16,Webcam HD,Electronics,South,4,59.99
+ORD-10096,2026-11-10,Noise-Cancel Headphones,Electronics,Central,6,129.99
+ORD-10106,2026-11-25,Gel Pen Set,Stationery,Central,4,9.99
+ORD-10165,2026-11-04,Standing Desk,Furniture,South,1,499.0
+ORD-10129,2026-11-26,Webcam HD,Electronics,South,2,59.99
+ORD-10098,2026-11-15,Laptop Stand,Accessories,Central,2,39.95
